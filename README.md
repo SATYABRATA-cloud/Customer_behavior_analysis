@@ -84,9 +84,3 @@ The Power BI dashboard provides a high-level overview of key metrics and allows 
 
 ---
 
-## How to Run the Project
-
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/your-username/data-analytics-project.git
-   cd data-analytics-project
