@@ -72,7 +72,9 @@ The Power BI dashboard provides a high-level overview of key metrics and allows 
 - Identify trends and patterns
 - Drill down into specific categories using filters
 
-> *(Screenshots or a Power BI link can be added here)*
+<img width="1316" height="735" alt="image" src="https://github.com/user-attachments/assets/fc88a717-04cc-4a5c-93ca-bf4483f1e46f" />
+
+
 
 ---
 
